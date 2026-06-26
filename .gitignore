@@ -1,0 +1,15 @@
+# IntelliJ
+.idea/
+
+# Maven
+target/
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
