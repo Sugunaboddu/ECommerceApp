@@ -1,11 +1,11 @@
-package com.shoppingmall.controller;
+package com.ecommerceapp.controller;
 
-import com.shoppingmall.service.OrderService;
+import com.ecommerceapp.service.OrderService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.http.ResponseEntity;
-import com.shoppingmall.entity.Order;
-import com.shoppingmall.repository.OrderRepository;
+import com.ecommerceapp.entity.Order;
+import com.ecommerceapp.repository.OrderRepository;
 
 @RestController
 @RequestMapping("/api/orders")

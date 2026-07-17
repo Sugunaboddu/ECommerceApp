@@ -1,9 +1,9 @@
-package com.shoppingmall.repository;
+package com.ecommerceapp.repository;
 
-import com.shoppingmall.entity.Cart;
+import com.ecommerceapp.entity.Cart;
 import org.springframework.data.jpa.repository.JpaRepository;
-import com.shoppingmall.entity.User;
-import com.shoppingmall.entity.Product;
+import com.ecommerceapp.entity.User;
+import com.ecommerceapp.entity.Product;
 
 import java.util.List;
 

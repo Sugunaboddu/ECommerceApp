@@ -1,9 +1,9 @@
-package com.shoppingmall.controller;
+package com.ecommerceapp.controller;
 
-import com.shoppingmall.dto.LoginRequest;
-import com.shoppingmall.dto.RegisterRequest;
-import com.shoppingmall.service.UserService;
-import com.shoppingmall.util.ApiResponse;
+import com.ecommerceapp.dto.LoginRequest;
+import com.ecommerceapp.dto.RegisterRequest;
+import com.ecommerceapp.service.UserService;
+import com.ecommerceapp.util.ApiResponse;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 import jakarta.validation.Valid;

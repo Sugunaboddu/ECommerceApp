@@ -1,4 +1,4 @@
-package com.shoppingmall.security;
+package com.ecommerceapp.security;
 
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;

@@ -1,12 +1,12 @@
-package com.shoppingmall.serviceimpl;
+package com.ecommerceapp.serviceimpl;
 
-import com.shoppingmall.dto.LoginRequest;
-import com.shoppingmall.dto.RegisterRequest;
-import com.shoppingmall.entity.User;
-import com.shoppingmall.repository.UserRepository;
-import com.shoppingmall.security.JwtUtil;
-import com.shoppingmall.service.UserService;
-import com.shoppingmall.entity.Role;
+import com.ecommerceapp.dto.LoginRequest;
+import com.ecommerceapp.dto.RegisterRequest;
+import com.ecommerceapp.entity.User;
+import com.ecommerceapp.repository.UserRepository;
+import com.ecommerceapp.security.JwtUtil;
+import com.ecommerceapp.service.UserService;
+import com.ecommerceapp.entity.Role;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;

@@ -1,4 +1,4 @@
-package com.shoppingmall.entity;
+package com.ecommerceapp.entity;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;

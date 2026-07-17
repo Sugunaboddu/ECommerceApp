@@ -1,9 +1,12 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { addToCart } from "../services/api";
+import "./Products.css";
 
 
 function Products() {
+
+
 
   const [products, setProducts] = useState([]);
   const navigate = useNavigate();
@@ -66,18 +69,30 @@ function Products() {
       ) : (
         <div className="products-grid">
           {products.map((p) => (
-            <div className="product-card" key={p.id}>
+            <div
+              key={p.id}
+              className="product-card"
+              onClick={() => navigate(`/products/${p.id}`)}
+              style={{ cursor: "pointer" }}
+            >
               {/* 📸 Product Image */}
-           <img
-             src={`http://localhost:8080/images/${p.image}`}
-             alt={p.name}
-             className="product-image"
-           />
+           <div className="image-box">
+             <img
+               src={`http://localhost:8080/images/${p.image}`}
+               alt={p.name}
+               className="product-image"
+             />
+           </div>
               <h3>{p.name}</h3>
 
               <p className="product-price">₹{p.price}</p>
 
-              <button onClick={() => handleAddToCart(p.id)}>
+              <button
+                onClick={(e) => {
+                  e.stopPropagation();
+                  handleAddToCart(p.id);
+                }}
+              >
                 Add to Cart 🛒
               </button>
             </div>

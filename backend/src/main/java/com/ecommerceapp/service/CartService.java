@@ -1,6 +1,6 @@
-package com.shoppingmall.service;
+package com.ecommerceapp.service;
 
-import com.shoppingmall.entity.Cart;
+import com.ecommerceapp.entity.Cart;
 import java.util.List;
 
 public interface CartService {

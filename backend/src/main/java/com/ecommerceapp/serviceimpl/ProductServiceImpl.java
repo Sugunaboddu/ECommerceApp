@@ -1,8 +1,8 @@
-package com.shoppingmall.serviceimpl;
+package com.ecommerceapp.serviceimpl;
 
-import com.shoppingmall.entity.Product;
-import com.shoppingmall.repository.ProductRepository;
-import com.shoppingmall.service.ProductService;
+import com.ecommerceapp.entity.Product;
+import com.ecommerceapp.repository.ProductRepository;
+import com.ecommerceapp.service.ProductService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

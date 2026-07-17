@@ -1,12 +1,12 @@
-package com.shoppingmall.serviceimpl;
+package com.ecommerceapp.serviceimpl;
 
-import com.shoppingmall.entity.Cart;
-import com.shoppingmall.entity.Product;
-import com.shoppingmall.entity.User;
-import com.shoppingmall.repository.CartRepository;
-import com.shoppingmall.repository.ProductRepository;
-import com.shoppingmall.repository.UserRepository;
-import com.shoppingmall.service.CartService;
+import com.ecommerceapp.entity.Cart;
+import com.ecommerceapp.entity.Product;
+import com.ecommerceapp.entity.User;
+import com.ecommerceapp.repository.CartRepository;
+import com.ecommerceapp.repository.ProductRepository;
+import com.ecommerceapp.repository.UserRepository;
+import com.ecommerceapp.service.CartService;
 import org.springframework.stereotype.Service;
 import org.springframework.security.core.context.SecurityContextHolder;
 

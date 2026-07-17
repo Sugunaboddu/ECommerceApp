@@ -1,4 +1,4 @@
-package com.shoppingmall.util;
+package com.ecommerceapp.util;
 
 public class ApiResponse {
 

@@ -1,4 +1,4 @@
-package com.shoppingmall.service;
+package com.ecommerceapp.service;
 
 public interface OrderService {
 

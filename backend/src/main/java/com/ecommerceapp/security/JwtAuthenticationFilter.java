@@ -1,4 +1,4 @@
-package com.shoppingmall.security;
+package com.ecommerceapp.security;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

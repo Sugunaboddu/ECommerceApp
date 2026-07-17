@@ -1,7 +1,7 @@
-package com.shoppingmall.security;
+package com.ecommerceapp.security;
 
-import com.shoppingmall.entity.User;
-import com.shoppingmall.repository.UserRepository;
+import com.ecommerceapp.entity.User;
+import com.ecommerceapp.repository.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.userdetails.*;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;

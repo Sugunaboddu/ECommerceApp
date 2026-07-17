@@ -1,6 +1,6 @@
-package com.shoppingmall.controller;
+package com.ecommerceapp.controller;
 
-import com.shoppingmall.service.CartService;
+import com.ecommerceapp.service.CartService;
 import org.springframework.web.bind.annotation.*;
 
 @RestController

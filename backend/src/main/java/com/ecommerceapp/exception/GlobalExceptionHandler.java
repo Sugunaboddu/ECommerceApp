@@ -1,6 +1,6 @@
-package com.shoppingmall.exception;
+package com.ecommerceapp.exception;
 
-import com.shoppingmall.util.ApiResponse;
+import com.ecommerceapp.util.ApiResponse;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.*;

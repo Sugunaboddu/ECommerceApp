@@ -1,4 +1,4 @@
-package com.shoppingmall.entity;
+package com.ecommerceapp.entity;
 
 public enum Role {
     USER,

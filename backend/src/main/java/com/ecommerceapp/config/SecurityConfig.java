@@ -1,6 +1,6 @@
-package com.shoppingmall.config;
+package com.ecommerceapp.config;
 
-import com.shoppingmall.security.JwtAuthenticationFilter;
+import com.ecommerceapp.security.JwtAuthenticationFilter;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
@@ -46,6 +46,7 @@ public class SecurityConfig {
                         .requestMatchers("/api/orders/**").authenticated()
                         .requestMatchers("/api/orders/*/status").hasRole("ADMIN")
                         .requestMatchers("/images/**").permitAll()
+                        .requestMatchers("/api/admin/**").hasRole("ADMIN")
 
                         // ✅ Everything else
                         .anyRequest().authenticated()

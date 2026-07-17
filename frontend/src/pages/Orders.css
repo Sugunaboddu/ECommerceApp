@@ -1,0 +1,102 @@
+.orders-container{
+    padding:30px;
+    background:#f4f7fb;
+    min-height:100vh;
+}
+
+.orders-container h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#1e3a8a;
+}
+
+.order-card{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.order-left{
+    flex:1;
+}
+
+.order-date{
+    color:gray;
+    margin-bottom:15px;
+}
+
+.order-items{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.order-item-box{
+    display:flex;
+    gap:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:10px;
+    width:320px;
+}
+
+.order-img{
+    width:90px;
+    height:90px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.item-details{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.item-name{
+    font-weight:bold;
+    margin-bottom:5px;
+}
+
+.item-price,
+.item-qty,
+.item-total{
+    margin:2px 0;
+}
+
+.order-summary{
+    margin-top:20px;
+    font-size:18px;
+    color:#2563eb;
+}
+
+.order-status{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-width:140px;
+}
+
+.status{
+    padding:10px 20px;
+    border-radius:30px;
+    color:white;
+    font-weight:bold;
+}
+
+.status.placed{
+    background:#f59e0b;
+}
+
+.status.shipped{
+    background:#3b82f6;
+}
+
+.status.delivered{
+    background:#16a34a;
+}

@@ -1,7 +1,7 @@
-package com.shoppingmall.controller;
+package com.ecommerceapp.controller;
 
-import com.shoppingmall.entity.Product;
-import com.shoppingmall.service.ProductService;
+import com.ecommerceapp.entity.Product;
+import com.ecommerceapp.service.ProductService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

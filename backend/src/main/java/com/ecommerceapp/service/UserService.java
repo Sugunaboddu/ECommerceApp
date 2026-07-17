@@ -1,8 +1,8 @@
-package com.shoppingmall.service;
+package com.ecommerceapp.service;
 
-import com.shoppingmall.dto.LoginRequest;
-import com.shoppingmall.dto.RegisterRequest;
-import com.shoppingmall.entity.User;
+import com.ecommerceapp.dto.LoginRequest;
+import com.ecommerceapp.dto.RegisterRequest;
+import com.ecommerceapp.entity.User;
 
 
 public interface UserService {

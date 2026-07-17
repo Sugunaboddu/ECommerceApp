@@ -1,6 +1,6 @@
-package com.shoppingmall.service;
+package com.ecommerceapp.service;
 
-import com.shoppingmall.entity.Product;
+import com.ecommerceapp.entity.Product;
 
 import java.util.List;
 

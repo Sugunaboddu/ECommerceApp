@@ -1,4 +1,4 @@
-package com.shoppingmall.controller;
+package com.ecommerceapp.controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

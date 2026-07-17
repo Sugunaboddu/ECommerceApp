@@ -1,4 +1,4 @@
-package com.shoppingmall.dto;
+package com.ecommerceapp.dto;
 
 import jakarta.validation.constraints.*;
 

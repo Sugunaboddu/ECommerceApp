@@ -1,6 +1,6 @@
-package com.shoppingmall.repository;
+package com.ecommerceapp.repository;
 
-import com.shoppingmall.entity.OrderItem;
+import com.ecommerceapp.entity.OrderItem;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface OrderItemRepository extends JpaRepository<OrderItem, Long> {

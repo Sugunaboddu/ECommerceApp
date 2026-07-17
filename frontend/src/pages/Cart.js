@@ -148,8 +148,11 @@ function Cart() {
 
             <hr />   {/* 🔥 ADD HERE */}
 
-            <button className="order-btn" onClick={placeOrder}>
-              Place Order 🧾
+            <button
+              className="order-btn"
+              onClick={() => navigate("/checkout")}
+            >
+              Proceed to Checkout 💳
             </button>
 
             <button onClick={() => navigate("/orders")}>

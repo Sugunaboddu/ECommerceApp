@@ -1,4 +1,4 @@
-package com.shoppingmall.entity;
+package com.ecommerceapp.entity;
 
 import jakarta.persistence.*;
 import java.util.List;

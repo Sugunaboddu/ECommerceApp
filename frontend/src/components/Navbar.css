@@ -1,0 +1,102 @@
+/* ==========================
+   Navbar
+========================== */
+
+.navbar {
+  width: 100%;
+  background: #1f2937;
+  color: white;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  border-bottom: 1px solid #374151;
+  box-shadow: 0 3px 10px rgba(0,0,0,.15);
+}
+
+/* ==========================
+   Navbar Container
+========================== */
+
+.navbar-container {
+  max-width: 1400px;
+  margin: 0 auto;
+
+  padding: 18px 30px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ==========================
+   Logo
+========================== */
+
+.logo {
+  font-size: 42px;
+  font-weight: 700;
+  color: white;
+  cursor: pointer;
+
+  margin: 0;
+}
+
+/* ==========================
+   Navigation
+========================== */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+
+  gap: 25px;
+
+  margin-left: auto;   /* ⭐ Pushes menu to right */
+}
+
+.nav-btn {
+  background: transparent;
+  color: white;
+
+  border: none;
+
+  padding: 10px 16px;
+
+  font-size: 17px;
+
+  cursor: pointer;
+
+  border-radius: 8px;
+
+  transition: .3s;
+}
+
+.nav-btn:hover {
+  background: #2563eb;
+      color: white;
+}
+
+/* ==========================
+   Logout Button
+========================== */
+
+.logout-btn {
+  background: #ef4444;
+  color: white;
+
+  border: none;
+
+  padding: 10px 18px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+}

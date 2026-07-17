@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import "./AdminOrders.css";
 
 function AdminOrders() {
 const handleLogout = () => {
@@ -61,30 +62,55 @@ const handleLogout = () => {
   };
 
   return (
-    <div>
-      <h2>Admin Panel - Orders</h2>
+    <div className="admin-orders-container">
+      <div className="admin-orders-header">
+        <h1>📦 Order Management</h1>
+
+        <button
+          className="logout-btn"
+          onClick={handleLogout}
+        >
+          Logout 🚪
+        </button>
+      </div>
+
+      <div className="orders-grid">
 
       {orders.map(order => (
-        <div key={order.id} style={{
-          border: "1px solid black",
-          margin: "10px",
-          padding: "10px"
-        }}>
-          <h3>Order ID: {order.id}</h3>
+
+       <div
+         key={order.id}
+         className="order-card"
+       >
+          <h3>Order #{order.id}</h3>
           <p>Status: {order.status}</p>
+          <p>
+            <strong>Total:</strong> ₹ {order.totalAmount}
+          </p>
+
+          <p>
+            <strong>Date:</strong> {order.orderDate}
+          </p>
 
           {/* 🔥 BUTTONS */}
-          <button onClick={() => updateStatus(order.id, "SHIPPED")}>
-            Mark SHIPPED
+          <button
+            className="btn-update"
+            onClick={() => updateStatus(order.id, "SHIPPED")}
+          >
+            🚚 Ship
           </button>
 
-          <button onClick={() => updateStatus(order.id, "DELIVERED")}>
-            Mark DELIVERED
+          <button
+            className="btn-delete"
+            onClick={() => updateStatus(order.id, "DELIVERED")}
+          >
+            ✅ Deliver
           </button>
 
-                <button onClick={handleLogout}>Logout 🚪</button>
-        </div>
+</div>
+
       ))}
+       </div>
     </div>
   );
 }

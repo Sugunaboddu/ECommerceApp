@@ -1,4 +1,5 @@
 import { useNavigate } from "react-router-dom";
+import "./Navbar.css";
 
 function Navbar() {
 
@@ -14,60 +15,69 @@ function Navbar() {
   };
 
   return (
-    <div style={{
-      display: "flex",
-      justifyContent: "space-between",
-      alignItems: "center",
-      background: "#333",
-      color: "white",
-      padding: "15px"
-    }}>
+    <div className="navbar">
 
-      {/* 🏷 App Name */}
-     <h2
-       style={{ cursor: "pointer", fontWeight: "bold" }}
-       onClick={() => navigate("/products")}
-     >
-       🛒 Cartify
-     </h2>
-      {/* 🔘 Navigation */}
-      <div>
-        <button onClick={() => navigate("/products")}>Products</button>
+      <div className="navbar-container">
 
-        <button style={{ marginLeft: "10px" }} onClick={() => navigate("/cart")}>
-          Cart
-        </button>
-
-        <button style={{ marginLeft: "10px" }} onClick={() => navigate("/orders")}>
-          Orders
-        </button>
-
-        {/* 👨‍💼 Admin only */}
-        {role === "ROLE_ADMIN" && (
-          <>
-            <button
-              style={{ marginLeft: "10px" }}
-              onClick={() => navigate("/admin/products")}
-            >
-              Admin Products
-            </button>
-
-            <button
-              style={{ marginLeft: "10px" }}
-              onClick={() => navigate("/admin/orders")}
-            >
-              Admin Orders
-            </button>
-          </>
-        )}
-
-        {/* 🚪 Logout */}
-        <button
-          style={{ marginLeft: "10px", backgroundColor: "red" }}
-          onClick={logout}
+        {/* Logo */}
+        <h2
+          className="logo"
+          onClick={() => navigate("/products")}
         >
-          Logout
-        </button>
+          🛒 Cartify
+        </h2>
+
+        {/* Navigation */}
+        <div className="nav-links">
+
+          <button
+            className="nav-btn"
+            onClick={() => navigate("/products")}
+          >
+            Products
+          </button>
+
+          <button
+            className="nav-btn"
+            onClick={() => navigate("/cart")}
+          >
+            Cart
+          </button>
+
+          <button
+            className="nav-btn"
+            onClick={() => navigate("/orders")}
+          >
+            Orders
+          </button>
+
+          {role === "ADMIN" && (
+            <>
+              <button
+                className="nav-btn"
+                onClick={() => navigate("/admin/products")}
+              >
+                Admin Products
+              </button>
+
+              <button
+                className="nav-btn"
+                onClick={() => navigate("/admin/orders")}
+              >
+                Admin Orders
+              </button>
+            </>
+          )}
+
+          <button
+            className="logout-btn"
+            onClick={logout}
+          >
+            Logout
+          </button>
+
+        </div>
+
       </div>
 
     </div>
